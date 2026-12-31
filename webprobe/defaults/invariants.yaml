@@ -1,0 +1,6 @@
+console_errors:      { enabled: true,  severity: high,   ignore: ["ResizeObserver loop"] }
+http_5xx:            { enabled: true,  severity: critical }
+http_4xx_unexpected: { enabled: true,  severity: medium,  allow: [401, 404] }
+unhandled_rejection: { enabled: true,  severity: high }
+form_validation:     { enabled: true,  severity: high }
+response_time:       { enabled: true,  severity: low,     threshold_ms: 3000 }

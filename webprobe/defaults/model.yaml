@@ -1,0 +1,6 @@
+# Which reasoner backs the agents.
+#   heuristic — deterministic, zero-cost, hermetic (default; used by tests)
+#   llm       — real model through the OpenAI Agents SDK (needs OPENAI_API_KEY)
+reasoner: heuristic
+model_name: gpt-5.5
+reasoning_effort: high
