@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+.ruff_cache/
+demo_project/app_model/
+demo_project/specs/
+demo_project/tests/
+demo_project/runs/
+demo_project/.auth/
+runs/
+.auth/
+test-results/
+playwright-report/
+.coverage
+
+# local runtime database
+*.db
+*.db-shm
+*.db-wal
+
+# management UI workspace (user data)
+workspace/
+
+# demo output
+demo_out/

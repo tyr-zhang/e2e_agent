@@ -1,0 +1,22 @@
+budget:
+  max_nodes: 40
+  max_actions: 400
+  max_depth: 6
+  max_seconds: 600
+  max_turns_per_node: 12
+
+exclude_paths:
+  - '/logout'
+
+keep_query_params: []
+
+# a11y roles stripped from the structural fingerprint (page noise)
+strip_roles:
+  - 'generic'
+
+priority_weights:
+  requirement_hit: 1.0
+  form_complexity: 0.6
+  state_change: 0.8
+  depth: 0.3
+  similarity: 0.5

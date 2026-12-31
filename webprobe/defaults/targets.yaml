@@ -1,0 +1,12 @@
+name: demo
+base_url: http://127.0.0.1:8901
+default_role: customer
+roles:
+  customer:
+    username: customer
+    password_env: WEBPROBE_DEMO_CUSTOMER_PASSWORD
+    landing: /
+  admin:
+    username: admin
+    password_env: WEBPROBE_DEMO_ADMIN_PASSWORD
+    landing: /
